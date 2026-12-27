@@ -2,6 +2,13 @@
 
 SpotOver is a tablet-oriented software development environment designed to support coding for target systems with limited computing resources or Internet access. It separates code editing from resource-intensive development tasks through a distributed client-server architecture.
 
+##### Build Sample
+https://github.com/user-attachments/assets/2b373274-9733-4a5e-89a2-5f295ecb1b2a
+##### Graph Sample
+https://github.com/user-attachments/assets/e7fccda2-3080-4aff-a3f9-491df65ebd1e
+##### Rewind Sample
+https://github.com/user-attachments/assets/77381a86-d8d8-4abf-af84-b41052edf512
+
 ## Architecture
 
 - **SpotOver Client:** An Android application providing a code editor and an interface for remote development tasks.
